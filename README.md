@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hola, soy Ignacio Gomes dos Ramos
 
-<!--
-**nachogdr/nachogdr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack con foco en backend, en Comodoro Rivadavia (Patagonia argentina).
 
-Here are some ideas to get you started:
+Trabajo en el Departamento de Integración de Sistemas de la SCPL, donde desarrollé la [Oficina Virtual](https://mi.scpl.coop): el portal de autogestión de la cooperativa, que usan unas 30.000 personas por mes. Me ocupo del ciclo completo: relevamiento de requerimientos, desarrollo, integraciones, infraestructura y automatización de procesos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Con qué trabajo**
+- Backend: PHP (Laravel, CodeIgniter, Yii), Python, APIs REST, servicios SOAP
+- Frontend: Livewire, Alpine.js, React, Tailwind, Bootstrap
+- Bases de datos: MySQL, SQL Server
+- Automatización: n8n
+- Infraestructura: Linux, Nginx, Redis, Git
+
+**Próximos pasos**
+- Proyectos propios en Python
+- Más React, Docker y testing
+- Explorar Rust y el trabajo con datos
+
+**Formación:** Analista Programador Universitario y estudiante avanzado de la Licenciatura en Informática (UNPSJB).
+
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/ignaciogomesdosramos)
